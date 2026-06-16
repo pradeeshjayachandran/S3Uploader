@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+packages/
+
+# .NET secrets / user-local files
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+
+# Publish output
+publish/
+
+# OS
+.DS_Store
+Thumbs.db
